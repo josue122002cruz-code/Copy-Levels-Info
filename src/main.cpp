@@ -3,6 +3,8 @@
 #include <Geode/utils/cocos.hpp>
 #include <Geode/loader/Mod.hpp>
 #include <Geode/ui/ScrollLayer.hpp>
+#include <Geode/ui/Popup.hpp>
+#include <Geode/ui/Notification.hpp>
 #include <algorithm>
 #include <cmath>
 #include <sstream>
@@ -212,6 +214,8 @@ protected:
         this->m_mainLayer->addChild(listBg);
 
         m_scrollLayer = ScrollLayer::create(CCSize(scrollW, scrollH));
+        // Geode 6: ScrollLayer ya no ignora el anchor point por defecto
+        m_scrollLayer->setAnchorPoint(CCPoint(0.f, 0.f));
         m_scrollLayer->setPosition(CCPoint((popupW - scrollW) / 2, 75.f));
         m_scrollLayer->setTouchEnabled(false);
 
