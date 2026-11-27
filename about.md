@@ -5,3 +5,5 @@ Copy Level Info allows you to quickly copy detailed information about any Geomet
 # Warning
 The object counter may not be accurate in some cases.
 
+This mod had been cancelled, so I, Josue, ported it for this version with Claude.
+
