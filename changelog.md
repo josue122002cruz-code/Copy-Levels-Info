@@ -1,3 +1,6 @@
+## v1.2.9
+* Port to Geode 6 / Geometry Dash 2.2091
+
 ## v1.2.8
 * version update and clean code
 
